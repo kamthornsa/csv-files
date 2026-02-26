@@ -1,0 +1,7 @@
+order_id,origin,destination,distance_km,weight_kg,cost,lead_time_days,status
+ORD001,Bangkok,Chonburi,80,50,1200,1,Delivered
+ORD002,Bangkok,ChiangMai,700,120,4500,3,In Transit
+ORD003,Rayong,Bangkok,150,30,800,2,Delivered
+ORD004,Phuket,Bangkok,840,200,6200,4,Pending
+ORD005,Bangkok,Khorat,260,80,2100,2,Delivered
+ORD006,Chonburi,Phuket,950,150,5800,5,In Transit
